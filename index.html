@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ritchagan M A | Frontend & UI Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Ritchagan M A, an aspiring Frontend Developer and UI Developer specializing in responsive, user-friendly web interfaces."
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="preloader">
+      <div class="spinner"></div>
+    </div>
+
+    <header>
+      <div class="nav-container">
+        <a href="#hero" class="logo">Portfolio</a>
+        <nav>
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li>
+              <a href="#certifications" class="nav-link">Certifications</a>
+            </li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle Theme"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="hero">
+      <div class="hero-content">
+        <p class="hero-subtitle">Hi there, I am</p>
+        <h1 class="hero-title">Ritchagan M A</h1>
+        <h2 class="hero-typing-container">
+          I'm a <span class="typing-text" id="typingElement"></span>
+        </h2>
+        <p class="hero-description">
+          An aspiring frontend developer dedicated to constructing responsive
+          layouts, striking user interfaces, and modular clean code structures.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary"
+            >Hire Me <i class="fa-solid fa-paper-plane"></i
+          ></a>
+          <a
+            href="CV/Ritchagan M A Resume.pdf"
+            class="btn btn-secondary"
+            download
+          >
+            Download CV <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <div class="profile-image-wrapper">
+          <div class="profile-ring ring-1"></div>
+          <div class="profile-ring ring-2"></div>
+          <div class="profile-circle">
+            <i class="fa-solid fa-user profile-placeholder-icon"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid-equal">
+        <div class="glass-card equal-height-card">
+          <div class="card-subtitle">
+            <i class="fa-solid fa-user"></i> About Me
+          </div>
+          <p>
+            I am a BCA graduate and aspiring Frontend Developer with strong
+            interest in building responsive, user-friendly, and visually
+            appealing websites. I enjoy creating modern interfaces using HTML,
+            CSS, JavaScript, Bootstrap, and React basics.
+          </p>
+          <p style="margin-top: 1rem">
+            In my free time, I explore frontend development concepts and build
+            creative UI projects. I am passionate about learning new
+            technologies and continuously improving my development skills.
+          </p>
+        </div>
+        <div class="glass-card equal-height-card">
+          <div class="card-subtitle">
+            <i class="fa-solid fa-briefcase"></i> Professional Summary
+          </div>
+          <p>
+            Aspiring Frontend Developer with knowledge of HTML, CSS, JavaScript,
+            Bootstrap, and React basics. Passionate about creating responsive
+            and visually appealing web interfaces. Experienced in developing
+            multiple frontend projects and building creative UI designs. Seeking
+            opportunities to grow as a frontend developer while contributing to
+            meaningful projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical & Soft Skills</h2>
+      <div class="skills-grid">
+        <div class="glass-card skill-category">
+          <h3><i class="fa-solid fa-terminal"></i>Programming Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-badge"
+              ><i class="fa-brands fa-html5" style="color: #e34c26"></i>
+              HTML5</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-brands fa-css3-alt" style="color: #264de4"></i>
+              CSS3</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-brands fa-js" style="color: #f7df1e"></i>
+              JavaScript</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-brands fa-python" style="color: #3776ab"></i> Python
+              (Basics)</span
+            >
+          </div>
+        </div>
+        <div class="glass-card skill-category">
+          <h3><i class="fa-solid fa-laptop-code"></i> Frontend Development</h3>
+          <div class="skill-tags">
+            <span class="skill-badge"
+              ><i
+                class="fa-solid fa-mobile-screen-button"
+                style="color: #10b981"
+              ></i>
+              Responsive Web Design</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-brands fa-bootstrap" style="color: #7952b3"></i>
+              Bootstrap</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-brands fa-react" style="color: #61dafb"></i> React
+              (Basics)</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-solid fa-network-wired" style="color: #3b82f6"></i>
+              DOM Manipulation</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-solid fa-table-cells" style="color: #ec4899"></i>
+              CSS Grid & Flexbox</span
+            >
+          </div>
+        </div>
+
+        <div class="glass-card skill-category">
+          <h3>
+            <i class="fa-solid fa-screwdriver-wrench"></i> Tools & Platforms
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-badge"
+              ><i class="fa-solid fa-code" style="color: #007acc"></i> VS
+              Code</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-brands fa-git-alt" style="color: #f1502f"></i>
+              Git</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-brands fa-github"></i> GitHub</span
+            >
+            <span class="skill-badge"
+              ><i class="fa-solid fa-palette" style="color: #00c4cc"></i>
+              Canva</span
+            >
+          </div>
+        </div>
+
+        <div class="glass-card skill-category">
+          <h3><i class="fa-solid fa-users"></i> Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-badge">Communication</span>
+            <span class="skill-badge">Creativity</span>
+            <span class="skill-badge">Problem Solving</span>
+            <span class="skill-badge">Time Management</span>
+            <span class="skill-badge">Team Collaboration</span>
+            <span class="skill-badge">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">My Projects</h2>
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">
+          All Projects
+        </button>
+        <button class="filter-btn" data-filter="ui">UI Focused</button>
+        <button class="filter-btn" data-filter="app">Web Applications</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="glass-card project-card" data-category="ui">
+          <img
+            src="images/Ecommerce.png"
+            alt="E-Commerce Project"
+            class="project-image"
+          />
+          <div class="project-info">
+            <h3 class="project-title">E-Commerce Website UI</h3>
+            <p class="project-desc">
+              Modern and responsive e-commerce interface with interactive
+              product displays and user-friendly navigation.
+            </p>
+            <div class="project-links-center">
+              <a
+                href="https://richi-ecommerce.netlify.app/"
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card project-card" data-category="ui">
+          <img
+            src="images/Job Search Platform.png"
+            alt="E-Commerce Project"
+            class="project-image"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Job Search Platform UI</h3>
+            <p class="project-desc">
+              Responsive job portal interface featuring job listings, search
+              functionality, and intuitive navigation
+            </p>
+            <div class="project-links-center">
+              <a
+                href="https://richi-job-search-platform.netlify.app/"
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card project-card" data-category="ui">
+          <img
+            src="images/Coffee Shop.png"
+            alt="E-Commerce Project"
+            class="project-image"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Coffee Shop Website UI</h3>
+            <p class="project-desc">
+              Attractive coffee shop website interface with modern design and
+              responsive layouts.
+            </p>
+            <div class="project-links-center">
+              <a
+                href="https://richi-coffee-shop.netlify.app/"
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card project-card" data-category="app">
+          <img
+            src="images/Language Translator.png"
+            alt="E-Commerce Project"
+            class="project-image"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Language Translator</h3>
+            <p class="project-desc">
+              Simple multilingual translation interface designed for seamless
+              language conversion
+            </p>
+            <div class="project-links-center">
+              <a
+                href="https://richi-language-translator.netlify.app/"
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card project-card" data-category="app">
+          <img
+            src="images/Movie Search.png"
+            alt="E-Commerce Project"
+            class="project-image"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Movie Search Application</h3>
+            <p class="project-desc">
+              User-friendly movie search interface with responsive design and
+              interactive movie cards.
+            </p>
+            <div class="project-links-center">
+              <a
+                href="https://richi-movie-search.netlify.app/"
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card project-card" data-category="app">
+          <img
+            src="images/Todo List.png"
+            alt="E-Commerce Project"
+            class="project-image"
+          />
+          <div class="project-info">
+            <h3 class="project-title">Todo List Application</h3>
+            <p class="project-desc">
+              Clean and responsive task management application for organizing
+              daily activities.
+            </p>
+            <div class="project-links-center">
+              <a
+                href="https://richi-todo-list.netlify.app/"
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="education-grid">
+        <div class="glass-card education-box">
+          <div class="education-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p class="institution-name">S.I.V.E.T College</p>
+          <span class="education-meta">University of Madras - 2026</span>
+        </div>
+        <div class="glass-card education-box">
+          <div class="education-icon"><i class="fa-solid fa-school"></i></div>
+          <h3>Higher Secondary Certifications (HSC)</h3>
+          <p class="institution-name">St. Thomas Higher Secondary School</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2 class="section-title">Certifications</h2>
+      <div class="cert-structured-wrapper">
+        <div class="cert-block">
+          <h3>
+            <i class="fa-solid fa-briefcase"></i> Professional Internships
+          </h3>
+          <div class="cert-card-grid">
+            <div class="glass-card cert-visual-card">
+              <img
+                src="Screenshots/NoviTech MERN Stack Internship.png"
+                alt="NoviTech Certificate"
+                class="cert-image"
+              />
+              <span class="cert-title-text"
+                >MERN Stack Development Internship</span
+              >
+              <a
+                href="certificates/NoviTech MERN Stack Internship.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+              >
+                View
+              </a>
+            </div>
+
+            <div class="glass-card cert-visual-card">
+              <img
+                src="Screenshots/NoviTech UI UX Design Internship.png"
+                alt="NoviTech Certificate"
+                class="cert-image"
+              />
+              <span class="cert-title-text">UI/UX Design Internship</span>
+              <a
+                href="certificates/NoviTech UI UX Design Internship.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+              >
+                View
+              </a>
+            </div>
+            <div class="glass-card cert-visual-card">
+              <img
+                src="Screenshots/NoviTech FSD Internship.png"
+                alt="NoviTech Certificate"
+                class="cert-image"
+              />
+              <span class="cert-title-text"
+                >Full Stack Development Internship</span
+              >
+              <a
+                href="certificates/NoviTech FSD Internship.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+              >
+                View
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-block">
+          <h3><i class="fa-solid fa-award"></i> Other Certificates</h3>
+          <div class="cert-card-grid grid-four-columns">
+            <div class="glass-card cert-visual-card">
+              <span class="cert-title-text">Full Stack Masterclass</span>
+              <a
+                href="certificates/NoviTech FSD MasterClass.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+              >
+                View
+              </a>
+            </div>
+            <div class="glass-card cert-visual-card">
+              <span class="cert-title-text">Data Structures & Algorithms</span>
+              <a
+                href="certificates/NoviTech DSA.pdf.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+              >
+                View
+              </a>
+            </div>
+
+            <div class="glass-card cert-visual-card">
+              <span class="cert-title-text">AI-Driven IT Sectors</span>
+              <a
+                href="certificates/NoviTech AI.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+              >
+                View
+              </a>
+            </div>
+            <div class="glass-card cert-visual-card">
+              <span class="cert-title-text">Cyber Attack</span>
+              <a
+                href="certificates/NoviTech Cyber.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+              >
+                View
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-info-panel">
+          <div class="glass-card contact-method">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-text">
+              <h4>Email Me</h4>
+              <p>ritchagan04@gmail.com</p>
+            </div>
+          </div>
+          <div class="glass-card contact-method">
+            <div class="contact-icon">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div class="contact-text">
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/ritchagan" target="_blank"
+                ><p>linkedin.com/in/ritchagan</p></a
+              >
+            </div>
+          </div>
+          <div class="glass-card contact-method">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-text">
+              <h4>Mobile Number</h4>
+              <p>+91 9344573332</p>
+            </div>
+          </div>
+          <div class="glass-card contact-method">
+            <div class="contact-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Location</h4>
+              <p>Chennai, TamilNadu, India</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card">
+          <div class="contact-action-toggle">
+            <button
+              type="button"
+              class="action-tab-btn active"
+              id="switchToEmail"
+            >
+              Send via Email
+            </button>
+            <button type="button" class="action-tab-btn" id="switchToWhatsApp">
+              Send via WhatsApp
+            </button>
+          </div>
+          <form class="contact-form" id="portfolioContactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                class="form-control"
+                placeholder="Enter name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="Enter email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="5"
+                class="form-control"
+                placeholder="Write message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              id="submitFormBtn"
+              class="btn btn-primary btn-full-width"
+            >
+              Send Message via Email <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        &copy; 2026 Ritchagan M A. Built with precision & structural clean code.
+      </p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div class="modal" id="certModal">
+      <div class="modal-content">
+        <i class="fa-solid fa-xmark modal-close" id="modalClose"></i>
+        <h3 id="modalTitle" style="margin-bottom: 1rem; color: var(--primary)">
+          Certificate Title
+        </h3>
+        <div class="certificate-preview-box">
+          <i
+            class="fa-solid fa-file-pdf"
+            style="
+              font-size: 4rem;
+              margin-bottom: 1rem;
+              color: var(--secondary);
+            "
+          ></i>
+          <p>Digital Verified Credential File Preview</p>
+        </div>
+        <button
+          class="btn btn-primary"
+          onclick="alert('Downloading high quality verification attachment...')"
+        >
+          <i class="fa-solid fa-download"></i> Download Copy
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
